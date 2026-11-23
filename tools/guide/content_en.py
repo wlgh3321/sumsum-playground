@@ -1173,4 +1173,68 @@ PAGES += [
 
 <div class="tip"><p><b>In the app</b> — the SumSum Playground app lets you set up a group challenge room where family or friends compete on the same problems. Anyone you send the link to just taps it and the room opens in the app. Badges unlock as your games add up, which makes a one-game-a-day habit easier to keep.</p></div>
 '''},
+{
+'slug': 'aptitude-test-math', 'cat': 'learn', 'mins': 6,
+'title': 'Numerical reasoning tests — how to calculate faster with estimation and shortcuts',
+'desc': 'Running out of time on numerical reasoning or aptitude tests? Learn to stop calculating early: estimate from the answer options, compare fractions and work out percentage change in your head.',
+'body': '''
+<p class="lead">On aptitude and numerical reasoning tests, a common complaint is "I could have solved it with a bit more time." The problem usually isn't understanding the question. It's that the arithmetic eats the clock. These tests ask you to pick the right option, not to produce an exact figure, so knowing when to stop calculating is often the fastest win.</p>
+
+<h2>Where the time actually goes</h2>
+<p>If you replay how you worked through a practice set, the time tends to leak in the same places.</p>
+<ul>
+  <li><b>Calculating before looking at the options.</b> When the choices are far apart, a rough estimate would do, yet you work it out to two decimal places.</li>
+  <li><b>Finishing every division.</b> The question only asks which ratio is bigger, but you divide both out in full.</li>
+  <li><b>Redoing written working.</b> Doing the same sum twice because you don't quite trust it adds up quickly.</li>
+</ul>
+<p>So before trying to calculate faster, get into the habit of calculating only as much as the question needs.</p>
+
+<h2>Read the options, then estimate</h2>
+<p>Once you've read the question, glance at the options before you start. Check two things.</p>
+<ul>
+  <li><b>Size</b>: if the options differ in scale, getting the rough magnitude right is enough.</li>
+  <li><b>Spacing</b>: if the options are more than about 10% apart, the first two significant digits will settle it. Only go all the way when they're close together.</li>
+</ul>
+<div class="calc">4,870 × 0.31 ≈ ?
+Options: (a) 1,210 (b) 1,510 (c) 1,810
+→ 4,870 is about 5,000, 0.31 is about 0.3
+→ 5,000 × 0.3 = 1,500 → (b)</div>
+<p>The estimate isn't exact, but with the options 300 apart, that small error doesn't matter.</p>
+
+<h2>Break percentage change into 10% and 1%</h2>
+<p>Percentage change is the calculation that turns up most in data interpretation questions. Instead of dividing, work out 10% and 1% of the starting value and compare.</p>
+<div class="calc">3,480 → 3,820: what's the increase?
+→ The change: 340
+→ 10% of 3,480 is 348
+→ 340 is just under 348, so a little under 10% (about 9.8%)</div>
+<p>Set yourself a few benchmarks, such as "above or below 10%?" and "above 5%, half of that?", and most of the options fall away at this step. For more everyday practice with percentages, see <a href="/en/guide/mental-math-for-adults/">mental math for adults</a>.</p>
+
+<h2>Compare fractions without dividing</h2>
+<p>For questions like "which group has the higher rate?", you don't need to divide either fraction. Cross-multiply and compare.</p>
+<div class="calc">Which is bigger, 37/52 or 41/59?
+→ 37 × 59 = 2,183
+→ 41 × 52 = 2,132
+→ 2,183 is larger, so 37/52 is bigger</div>
+<p>If even that feels slow, look at how much the top and bottom each grew. 37 to 41 is roughly an 11% rise, while 52 to 59 is roughly 13%. The bottom grew faster, so 41/59 is the smaller one. You never found an exact value, but you have the answer.</p>
+
+<h2>Split multiplications and round to friendly numbers</h2>
+<p>Most multiplications you'll meet in a test fit a handful of shapes.</p>
+<ul>
+  <li><b>Times 25</b>: multiply by 100 and divide by 4. 48 × 25 = 4,800 ÷ 4 = 1,200.</li>
+  <li><b>Times 5</b>: multiply by 10 and halve. 86 × 5 = 860 ÷ 2 = 430.</li>
+  <li><b>Near a round number</b>: 196 × 7 is 200 × 7 = 1,400 minus 4 × 7 = 28, so 1,372.</li>
+</ul>
+<p>Knowing a shortcut and having it in your fingers are different things. If you still hesitate over two-digit addition or the times tables, the shortcuts won't save much time. There are more in <a href="/en/guide/mental-math-tips/">7 tricks for faster mental math</a>.</p>
+
+<h2>A ten-minute daily routine</h2>
+<p>Alongside past papers, a short daily session on basic arithmetic speed gives you breathing room on test day. In SumSum Playground, open <b>Practice</b> and set the difficulty to <b>Hard</b> (addition and subtraction up to 50, multiplication and division up to the 12s).</p>
+<ol>
+  <li><b>1 min Challenge (2–3 rounds)</b>: the 12 options are always laid out from smallest to largest, so you learn to estimate the answer first and look only in that area. It's close to how you scan multiple-choice options.</li>
+  <li><b><a href="/en/guide/true-or-false/">True or False</a> (1–2 rounds)</b>: builds the habit of checking an equation by its last digit and rough size, which helps break the urge to redo your working.</li>
+  <li><b>60-Question Race (1 round)</b>: you type every answer, so it shows whether the basics really come instantly. Note your time and compare it a week later.</li>
+</ol>
+<p>If rushing is making you careless, ease off the speed for a while. On a numerical test, one wrong answer usually costs more than the seconds you saved. For a way to rebuild accuracy first, see <a href="/en/guide/speed-and-accuracy/">speed or accuracy? cutting down careless mistakes</a>.</p>
+
+<div class="tip"><p><b>With your study group</b> — in the SumSum Playground app you can set up a group challenge room, and everyone you send the link to competes on the same problems. The leaderboard resets every three days, which makes it an easy way to keep each other going during exam prep.</p></div>
+'''},
 ]
