@@ -1237,4 +1237,74 @@ Options: (a) 1,210 (b) 1,510 (c) 1,810
 
 <div class="tip"><p><b>With your study group</b> — in the SumSum Playground app you can set up a group challenge room, and everyone you send the link to competes on the same problems. The leaderboard resets every three days, which makes it an easy way to keep each other going during exam prep.</p></div>
 '''},
+{
+'slug': 'mental-math-shopping', 'cat': 'learn', 'mins': 5,
+'title': 'Discounts, tips and splitting the bill — mental math without a calculator',
+'desc': 'Why stacked discounts don\'t add up, how to compare multi-buy deals, and quick ways to work out a tip or split a bill three ways in your head.',
+'body': '''
+<p class="lead">Is "40% off when you buy two" better than "buy two, get one free"? What does each person owe when three of you split dinner? You can always reach for your phone, but if you can ballpark it first, you decide faster and you'll notice straight away when a total looks wrong. The basics are in <a href="/en/guide/mental-math-for-adults/">mental math for adults</a>. This guide works through the situations that come up most at the shops and at the table.</p>
+
+<h2>Work out what you pay, not what you save</h2>
+<p>Finding the discount and then subtracting it is two steps. Multiplying by the share you actually pay is one. 30% off means you pay 70%; 25% off means you pay 75%.</p>
+<div class="calc">$38 with 25% off
+→ 75% is three quarters
+→ 38 ÷ 4 = 9.50
+→ 9.50 × 3 = $28.50</div>
+<p>For 25%, 50% and 75%, start by dividing by 4. For 10%, 20% and 30%, start from 10%.</p>
+
+<h2>Stacked discounts don't add up</h2>
+<p>"20% off, plus an extra 10% at the till" is not 30% off. The second discount comes off the already-reduced price, so it's worth less than it sounds.</p>
+<div class="calc">$50, 20% off then an extra 10% off
+→ After 20%: $40
+→ Extra 10%: 40 − 4 = $36
+→ A straight 30% off would be $35 ($1 less)</div>
+<p>In rates, 0.8 × 0.9 = 0.72, so it's really 28% off. When a fixed-amount coupon such as "$3 off" is mixed in, the order the discounts are applied can change the total slightly. If a receipt doesn't match what you expected, the order is the first thing to check.</p>
+
+<h2>Turn multi-buy deals into a price per item</h2>
+<p>Deals are much easier to compare once you ask what a single item really costs.</p>
+<ul>
+  <li><b>Buy one, get one free</b>: two for the price of one, so 50% off.</li>
+  <li><b>Buy two, get one free</b>: three for the price of two, so a third off, about 33%.</li>
+  <li><b>40% off when you buy two</b>: each item works out cheaper than buy two, get one free.</li>
+</ul>
+<p>When pack sizes differ, bring them to the same unit, such as the price per 100 g.</p>
+<div class="calc">Crisps: 150 g for $2.40 vs 400 g for $5.60
+→ 2.40 ÷ 1.5 = $1.60 per 100 g
+→ 5.60 ÷ 4 = $1.40 per 100 g
+→ The big bag is 20 cents cheaper per 100 g</div>
+<p>Of course, it's only a saving if you actually use it all, so weigh that up alongside the numbers.</p>
+
+<h2>Start every tip from 10%</h2>
+<p>Whatever percentage you settle on, 10% is the easy anchor: just move the decimal point one place.</p>
+<div class="calc">A $64 bill
+→ 10%: 6.40
+→ 15%: 6.40 + 3.20 (half of 10%) = 9.60
+→ 20%: 6.40 × 2 = 12.80
+→ 18%: 12.80 − 1.28 (2%) = 11.52</div>
+<p>How much to tip varies by country and by place. In practice most people round to something tidy like $12, so getting the rough size right is all you need.</p>
+
+<h2>Split the bill using friendly numbers</h2>
+<p>Four people is easy: halve it, then halve it again. Three or seven is where it gets awkward. Find a nearby total that divides cleanly, then deal with the difference.</p>
+<div class="calc">$87 between 3
+→ 90 ÷ 3 = 30
+→ Take off 3 ÷ 3 = 1
+→ $29 each
+
+$135 between 7
+→ 140 ÷ 7 = 20
+→ 5 ÷ 7 is about 0.70
+→ About $19.30 each</div>
+<p>For six, divide by 3 and then halve. For eight, halve three times. Agreeing to round each share up to the nearest dollar, with any extra going towards next time, saves even more arithmetic.</p>
+
+<h2>Make it automatic</h2>
+<p>Shortcuts only help at the checkout if the basic sums come without a pause. A few short rounds in SumSum Playground keep them sharp.</p>
+<ul>
+  <li><b>1 min Challenge</b>: the 12 options are laid out from smallest to largest, so you get used to estimating the answer before you look.</li>
+  <li><b><a href="/en/guide/true-or-false/">True or False</a></b>: trains you to judge whether a total is right from its last digit and rough size.</li>
+  <li><b>60-Question Race</b>: you type every answer, which shows whether your multiplication and division really come instantly.</li>
+</ul>
+<p>There are more shortcuts in <a href="/en/guide/mental-math-tips/">7 tricks for faster mental math</a>.</p>
+
+<div class="tip"><p><b>Bring the household in</b> — in the SumSum Playground app you can set up a group challenge room, so family or friends compete on the same problems. Badges unlock one by one as your records build up.</p></div>
+'''},
 ]
