@@ -5,7 +5,7 @@
 - [x] gugudan-fast | learn | 구구단 빨리 외우는 법 — 7단·8단이 어려운 이유와 순서 (2026-11-19)
 - [x] aptitude-test-math | learn | 인적성 수리 영역 계산 속도 올리는 법 (어른 대상) (2026-11-23)
 - [x] mental-math-shopping | learn | 계산기 없이 할인·팁·더치페이 계산하기 (2026-11-26)
-- [ ] fewer-calculation-mistakes | learn | 계산 실수 줄이는 법 — 자주 틀리는 5가지 유형
+- [x] fewer-calculation-mistakes | learn | 계산 실수 줄이는 법 — 자주 틀리는 5가지 유형 (2026-11-30)
 - [ ] two-digit-multiplication | learn | 두 자리 곱셈 암산 요령 (11 곱하기, 25 곱하기 등)
 - [ ] math-quiz-game | find | 수학 퀴즈 게임 — 혼자·여럿이 하는 방법
 - [ ] family-game | find | 온 가족이 하는 게임 — 세대가 달라도 같이 겨루는 법

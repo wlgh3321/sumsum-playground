@@ -1307,4 +1307,65 @@ $135 between 7
 
 <div class="tip"><p><b>Bring the household in</b> — in the SumSum Playground app you can set up a group challenge room, so family or friends compete on the same problems. Badges unlock one by one as your records build up.</p></div>
 '''},
+{
+'slug': 'fewer-calculation-mistakes', 'cat': 'learn', 'mins': 5,
+'title': 'How to stop making careless math mistakes — the 5 most common errors and how to catch them',
+'desc': 'Misaligned digits, a forgotten carry, subtracting the wrong way round, dropped zeros and swapped digits: the five errors behind most wrong answers, and a quick check for each.',
+'body': '''
+<p class="lead">Calculation mistakes feel random, but if you collect your wrong answers you'll find they keep turning up in the same places. That's as true for a student with a test paper as it is for an adult checking a receipt or a spreadsheet. Once you can name the type of mistake, you know exactly where to look. The general approach is covered in <a href="/en/guide/speed-and-accuracy/">Speed or accuracy? Cutting down careless mistakes</a>; this guide goes through the five errors that come up most often.</p>
+
+<h2>1. Digits that don't line up</h2>
+<p>When you work in columns, numbers have to be lined up on the right. If they aren't, you end up doing a completely different sum. It happens most when the two numbers have different lengths.</p>
+<div class="calc">305 + 48
+Lined up on the left: 305 + 480 = 785 (wrong)
+Lined up on the right: 305 + 48 = 353</div>
+<p><b>How to catch it</b>: before you start, ballpark the size. "300 plus about 50 is around 350." An answer of 785 is nowhere near, so it gets caught straight away.</p>
+
+<h2>2. A forgotten carry or borrow</h2>
+<p>You forget the 1 you carried, or you borrow from a column and then forget to reduce it. This is the most common mistake of all, and it gets worse the more you rush.</p>
+<div class="calc">47 + 36
+Ones: 7 + 6 = 13 → write 3, carry 1
+Forget the carry and you get 73; the answer is 83
+
+503 − 178
+The tens digit is 0, so borrow from the hundreds first
+500 → 400 + 90 + 10, so 13 − 8 = 5, 9 − 7 = 2, 4 − 1 = 3
+Answer: 325</div>
+<p><b>How to catch it</b>: for subtraction, add the number you took away back on. 325 + 178 = 503, so it's right. If borrowing across a zero trips you up, round instead: 503 − 200 = 303, then add back the extra 22 you took away to get 325. For the reasoning behind it all, see <a href="/en/guide/carrying-and-borrowing/">Carrying and borrowing without the confusion</a>.</p>
+
+<h2>3. Subtracting the wrong way round</h2>
+<p>You can't take 8 from 2, so your hand quietly does 8 − 2 instead. Even people who know how to borrow do this when they're going on autopilot.</p>
+<div class="calc">62 − 38
+The wrong way round: ones 6, tens 3 → 36 (wrong)
+With borrowing: 12 − 8 = 4, 50 − 30 = 20 → 24</div>
+<p><b>How to catch it</b>: again, adding back is the surest check. 36 + 38 is 74, not 62. A quick estimate helps too: "60 take away about 40 is around 20."</p>
+
+<h2>4. A dropped zero</h2>
+<p>In multiplication and division, skipping a place that holds a zero leaves the answer a digit short. Every step can be right and the answer still ten times too small, which is why checking the last digit won't catch it.</p>
+<div class="calc">408 × 5
+Skip the 0 and you get 240 (wrong); the answer is 2,040
+
+618 ÷ 6
+6 doesn't go into the 1 in the tens, so the answer needs a 0 there
+Drop it and you get 13 (wrong); the answer is 103</div>
+<p><b>How to catch it</b>: estimate from the leading digits. 400 × 5 is about 2,000 and 600 ÷ 6 is about 100. Just checking that your answer has the right number of digits catches nearly all of these. If division in general is the sticking point, <a href="/en/guide/division-help/">Helping a child who finds division hard</a> has a step-by-step approach.</p>
+
+<h2>5. Swapped or misread digits</h2>
+<p>The answer in your head is 56, but you write 65. Or you read a 6 as a 9, or a + as a ×. These have nothing to do with how good you are at arithmetic, which makes them all the more annoying.</p>
+<ul>
+  <li>After you write or type an answer, look at it once more before moving on.</li>
+  <li>When you read a problem, look at the operation sign first.</li>
+  <li>When writing by hand, take care with digits that look alike, such as 4 and 9 or 1 and 7.</li>
+</ul>
+
+<h2>Find your own pattern</h2>
+<p>Everyone has a favourite mistake. At the end of each SumSum Playground game, the review list on the results screen shows the right answer next to the one you gave, so tag each miss with its number from this list. After a few games, your habits start to show.</p>
+<ul>
+  <li><a href="/en/guide/true-or-false/">True or False</a>: you judge whether an equation is right, which builds the estimating and last-digit habits.</li>
+  <li><a href="/en/guide/beat-the-clock/">Beat the Clock</a>: a wrong answer costs you three seconds, so it trains you out of the rushed mistakes in types 2 and 3.</li>
+  <li><b>60-Question Race</b>: you type every answer yourself, which makes it a good test for the swapped digits in type 5.</li>
+</ul>
+
+<div class="tip"><p><b>Better with company</b> — in the SumSum Playground app you can set up a group challenge room, so family, friends or colleagues compete on the same problems. You can watch your rank climb as your mistakes drop, and badges unlock one by one as your records build up.</p></div>
+'''},
 ]
