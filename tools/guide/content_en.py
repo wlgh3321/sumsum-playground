@@ -1368,4 +1368,67 @@ Drop it and you get 13 (wrong); the answer is 103</div>
 
 <div class="tip"><p><b>Better with company</b> — in the SumSum Playground app you can set up a group challenge room, so family, friends or colleagues compete on the same problems. You can watch your rank climb as your mistakes drop, and badges unlock one by one as your records build up.</p></div>
 '''},
+{
+'slug': 'two-digit-multiplication', 'cat': 'learn', 'mins': 5,
+'title': 'Two-digit multiplication in your head — tricks for ×11, ×25 and ×19',
+'desc': 'How to multiply two-digit numbers without paper: splitting, the ×11 trick, ×25 and ×50, numbers just below a round number, and a few special pairs, with worked examples.',
+'body': '''
+<p class="lead">Single-digit multiplication comes straight out of your times tables, but ask most people to multiply two two-digit numbers and they reach for a pen. You don't have to. If you look at the shape of the numbers first, you can usually turn the problem into something easy enough to do in your head. These tricks are useful whether you're a student with a test coming up or an adult sizing up a quote or an order.</p>
+
+<h2>1. The all-rounder: split one number</h2>
+<p>This works for any two-digit multiplication. Break one number into tens and ones, multiply each part, then add.</p>
+<div class="calc">34 × 27
+→ 34 × 20 = 680
+→ 34 × 7 = 238
+→ 680 + 238 = 918</div>
+<p>If holding numbers in your head is the hard part, choosing which number to split can help. Split the 34 instead and you get 27 × 30 = 810 and 27 × 4 = 108, which are a little easier to add. Try both and keep whichever feels more natural. The basics of splitting are also in <a href="/en/guide/mental-math-tips/">7 tricks for faster mental math</a>.</p>
+
+<h2>2. Times 11: put the sum in the middle</h2>
+<p>To multiply a two-digit number by 11, pull its two digits apart and write their sum in the gap.</p>
+<div class="calc">43 × 11
+→ outside digits: 4 _ 3
+→ middle: 4 + 3 = 7
+→ 473</div>
+<p>If the sum is 10 or more, carry the 1 into the first digit.</p>
+<div class="calc">87 × 11
+→ middle: 8 + 7 = 15
+→ 8 15 7 → carry the 1 into the 8 to get 957</div>
+<p>Why it works: multiplying by 11 is the same as adding ten times the number to the number itself (430 + 43), so the two digits overlap and add up in the middle.</p>
+
+<h2>3. Times 25 and 50: go via 100</h2>
+<p>25 is a quarter of 100 and 50 is half of it. So to multiply by 25, multiply by 100 and divide by 4; to multiply by 50, multiply by 100 and halve.</p>
+<div class="calc">36 × 25 → 3,600 ÷ 4 = 900
+46 × 50 → 4,600 ÷ 2 = 2,300</div>
+<p>Push the same idea a little further and you get "halve one, double the other". The answer doesn't change, but the sum often gets much friendlier.</p>
+<div class="calc">16 × 35
+→ half of 16 is 8, double 35 is 70
+→ 8 × 70 = 560</div>
+
+<h2>4. Times 19, 29 or 99: round up, then take one away</h2>
+<p>When you're multiplying by a number that's one less than a round number, multiply by the round number and subtract once.</p>
+<div class="calc">47 × 19
+→ 47 × 20 = 940
+→ take away one 47
+→ 940 − 47 = 893
+
+38 × 99
+→ 38 × 100 = 3,800
+→ 3,800 − 38 = 3,762</div>
+<p>For 21 or 101, do the opposite and add one more. It's the same thinking you'd use for several items priced at 1.99, which is why adults tend to use this trick most. There are more everyday examples in <a href="/en/guide/mental-math-for-adults/">Mental math for adults</a>.</p>
+
+<h2>5. Spot the special pairs</h2>
+<p>Some products give themselves away just by how the digits look. They turn up a lot in test questions, so they're worth knowing.</p>
+<ul>
+  <li><b>Same tens digit, ones digits adding to 10</b>: for 43 × 47, put 4 × (4 + 1) = 20 in front and 3 × 7 = 21 behind to get 2,021.</li>
+  <li><b>Squaring a number ending in 5</b>: this is the same pattern. 65 × 65 is 6 × 7 = 42 followed by 25, so 4,225.</li>
+  <li><b>Pairs the same distance from a round number</b>: 48 and 52 are each 2 away from 50. Take 50 × 50 = 2,500, subtract 2 × 2 = 4, and you get 2,496.</li>
+</ul>
+<p>These only work when the conditions fit. If they don't, don't spend time hunting for a shortcut; going back to splitting is usually quickest.</p>
+
+<h2>Check your answer, then practise the basics</h2>
+<p>Give every mental answer a quick check on its last digit and its size. For 47 × 19, 7 × 9 = 63, so the answer must end in 3; and 50 × 20 is about 1,000, so 893 is the right size. <a href="/en/guide/true-or-false/">True or False</a>, where you decide whether an equation is right, is a good way to build that checking habit.</p>
+<p>Every trick here runs on times tables and two-digit addition and subtraction. Multiplication in SumSum Playground goes up to the 12 times table, so you won't get two-digit by two-digit problems directly, but it's a good way to make the underlying steps fast. In Practice, switch on multiplication only and set the level to <b>Hard</b> (up to the 12s), or turn on all four operations and play the <b>1 min Challenge</b>. If your times tables still feel shaky, start with <a href="/en/guide/gugudan-fast/">How to memorize times tables fast</a>.</p>
+
+<div class="tip"><p><b>More fun with company</b> — in the SumSum Playground app you can set up a group challenge room, so family, friends or colleagues compete on the same problems. You can watch your rank climb as you get quicker, and badges unlock one by one as your records build up.</p></div>
+'''},
 ]
