@@ -7,7 +7,7 @@
 - [x] mental-math-shopping | learn | 계산기 없이 할인·팁·더치페이 계산하기 (2026-11-26)
 - [x] fewer-calculation-mistakes | learn | 계산 실수 줄이는 법 — 자주 틀리는 5가지 유형 (2026-11-30)
 - [x] two-digit-multiplication | learn | 두 자리 곱셈 암산 요령 (11 곱하기, 25 곱하기 등) (2026-12-03)
-- [ ] math-quiz-game | find | 수학 퀴즈 게임 — 혼자·여럿이 하는 방법
+- [x] math-quiz-game | find | 수학 퀴즈 게임 — 혼자·여럿이 하는 방법 (2026-12-10)
 - [ ] family-game | find | 온 가족이 하는 게임 — 세대가 달라도 같이 겨루는 법
 - [ ] icebreaker-game | find | 회사·모임 아이스브레이킹 게임으로 계산 대결
 - [ ] classroom-math-game | find | 반 전체가 하는 수학 게임 (선생님용)

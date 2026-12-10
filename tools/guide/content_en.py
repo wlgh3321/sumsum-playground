@@ -1431,4 +1431,57 @@ Drop it and you get 13 (wrong); the answer is 103</div>
 
 <div class="tip"><p><b>More fun with company</b> — in the SumSum Playground app you can set up a group challenge room, so family, friends or colleagues compete on the same problems. You can watch your rank climb as you get quicker, and badges unlock one by one as your records build up.</p></div>
 '''},
+{
+'slug': 'math-quiz-game', 'cat': 'find', 'mins': 5,
+'title': 'Math quiz games — how to play solo or in a group, and how to write good questions',
+'desc': 'Turn a math quiz into a real game: beat your own record, run a quiz-show round at home or in class, and write good questions for every level.',
+'body': '''
+<p class="lead">A math quiz doesn't have to be a worksheet. Add a time limit, a score and someone to compare against, and the same questions start to feel like a game. Here's how to get the most out of math quizzes, whether you're playing alone or with a crowd.</p>
+
+<h2>Three things that turn a quiz into a game</h2>
+<p>Take any set of sums and add just one of these, and the mood changes.</p>
+<ul>
+  <li><b>Time</b>: "How many in a minute?" sharpens focus straight away.</li>
+  <li><b>Score</b>: when right answers earn points and wrong ones cost you, people stop guessing and start thinking.</li>
+  <li><b>Someone to beat</b>: yesterday's you, the person on the sofa, a friend in the group chat. A rival is what makes you want one more round.</li>
+</ul>
+<p>All six SumSum Playground games already have all three, so you can use any of them as a ready-made math quiz with no preparation.</p>
+
+<h2>Playing solo: race against yourself</h2>
+<p>When you quiz alone, your opponent is your last score. Pick one setup and stick with it, so you're comparing like with like and can tell whether you're actually improving.</p>
+<ul>
+  <li><b>1 min Challenge</b>: pick the right answer from 12 options. A wrong tap costs 5 points, so mashing buttons doesn't pay. It trains you to be quick and careful at the same time.</li>
+  <li><b>60-Question Race</b>: your score is how long it takes to get all 60 right. Whatever shows up in the mistakes list on the results screen is your current weak spot.</li>
+  <li><b>True or False</b>: decide whether each equation is right. A wrong call loses you 10 points and 3 seconds.</li>
+</ul>
+<p>Jot your scores down with the date. Watching the numbers creep in the right direction is a surprisingly good reason to keep going. If the same kinds of slip keep turning up, <a href="/en/guide/fewer-calculation-mistakes/">How to stop making careless math mistakes</a> will help you pin down which type they are.</p>
+
+<h2>In the same room: run it like a quiz show</h2>
+<p>At a family get-together or with a class, a quiz-show format works well. Choose one host and agree the rules before you start, and the whole thing runs without arguments.</p>
+<h3>True-or-false showdown</h3>
+<p>Put True or False on a TV or big screen. For each equation, everyone makes an O or an X with their arms. Get it wrong and you sit down; the last person standing wins. You can often spot a wrong equation from the last digit or from odd and even without working it all out, which makes it fun to watch as well as play. The tricks are in the <a href="/en/guide/true-or-false/">True or False guide</a>.</p>
+<h3>Hands-up round</h3>
+<p>The host reads out a question and the first hand up gets to answer. One point for a right answer; a wrong one passes the question to the next person. If wrong answers don't lose points, younger players are much happier to have a go.</p>
+<h3>Team relay</h3>
+<p>Split into two teams and take turns, ten questions each. Play it on the 60-Question Race and the team's total time becomes the score. Mixing strong and new players on the same team evens things out.</p>
+
+<h2>Writing your own questions</h2>
+<p>If the host is making up the questions, a few simple rules keep things moving.</p>
+<div class="table-wrap"><table>
+  <tr><th>One right answer</th><td>"Name a number bigger than 10" starts arguments.</td></tr>
+  <tr><th>Solvable in about 10 seconds</th><td>Long questions leave everyone else waiting and bored.</td></tr>
+  <tr><th>Start easy</th><td>Let everyone get the first few right to warm the room up.</td></tr>
+  <tr><th>Mix in real life</th><td>"Two things at 3.50 each?" Shopping sums get the adults interested too.</td></tr>
+</table></div>
+<p>By level, you might go like this: for beginners, addition and subtraction such as 7 + 8 or 15 − 6; for people who are getting comfortable, times tables such as 7 × 8 or 54 ÷ 9; and for the confident ones, 25 × 12 or three items at 1.99. Shortcuts for that last group are in <a href="/en/guide/two-digit-multiplication/">Two-digit multiplication in your head</a>.</p>
+
+<h2>Far apart: same questions, different times</h2>
+<p>If the family is spread out or friends can never find a common time, everyone can play when it suits them and just compare scores. The key is that everyone plays under the same conditions. In Ranked, the level and operations are fixed for everybody, so scores are a fair comparison.</p>
+<p>To keep it to people you know, try a <b>group challenge</b> in the SumSum Playground app. Create a room and post the link in your group chat; tapping it opens that room right in the app, and anyone who doesn't have the app yet is taken to the install page. Everyone gets the same problems for a day, and the ranking restarts every three days, so even latecomers have a shot at first place. The <a href="/en/guide/group-match/">group challenge guide</a> has the details.</p>
+
+<h2>Keeping it fun</h2>
+<p>Quizzes usually go stale when the same person wins every time. If skill levels are far apart, give each player a different level in Practice and compare scores. Keep rounds short and play them often. For more ways to compete, see <a href="/en/guide/math-game-with-friends/">Math games to play with friends</a>.</p>
+
+<div class="tip"><p><b>What the app adds</b> — in the SumSum Playground app you can create your own group challenge rooms, and the Hall of Fame shows your rank even if you're outside the top 20. As you play, your records build up and badges unlock one by one.</p></div>
+'''},
 ]
