@@ -1484,4 +1484,59 @@ Drop it and you get 13 (wrong); the answer is 103</div>
 
 <div class="tip"><p><b>What the app adds</b> — in the SumSum Playground app you can create your own group challenge rooms, and the Hall of Fame shows your rank even if you're outside the top 20. As you play, your records build up and badges unlock one by one.</p></div>
 '''},
+{
+'slug': 'family-game', 'cat': 'find', 'mins': 5,
+'title': 'Family games for all ages — a math game kids, parents and grandparents can play together',
+'desc': 'How to make one game fair for a whole family: picking games that suit every pair of hands, handicap rules that close the gap, a holiday tournament format, and playing with family who live far away.',
+'body': '''
+<p class="lead">Finding a game the whole family can play usually runs into the same wall. Pitch it at the kids and the adults are bored; pitch it at the adults and the kids give up in tears. A number game gets around this more easily than most, because you can set the level and the speed separately for each player. Here's how to get every generation round the same game, and actually enjoying it.</p>
+
+<h2>Why family games fizzle out</h2>
+<p>Most of the time it's because everyone knows who's going to win before you start. The person who always wins gets bored, and the person who always loses stops wanting to play. And if a grown-up loses on purpose, kids spot it straight away.</p>
+<p>A good family game is one where <b>nobody knows who'll win until the end</b>. That takes two things: controls simple enough for anyone to pick up, and rules that even out the difference in skill.</p>
+
+<h2>Start with a game that suits every pair of hands</h2>
+<p>The six SumSum Playground games each ask for answers in a slightly different way. Choose based on whoever is newest to it, and you'll have fewer false starts.</p>
+<ul>
+  <li><b>True or False</b>: look at the equation and tap O or X. There's no typing, so even people who rarely play phone games can join in right away.</li>
+  <li><b>Balloon Pop</b>: tap the right answer among four rising balloons. Ideal for young children who aren't confident with a keypad yet.</li>
+  <li><b>1 min Challenge</b>: pick the answer from 12 options. Rounds are short, so it's easy to pass one device around.</li>
+  <li><b>60-Question Race and Falling Problems</b>: you type each answer yourself. Best for a serious contest between people who are at home on a keypad.</li>
+</ul>
+<p>The full rules are in the <a href="/en/guide/true-or-false/">True or False</a> and <a href="/en/guide/balloon-pop/">Balloon Pop</a> guides.</p>
+
+<h2>Handicap rules that close the gap</h2>
+<p>In Practice, you can choose the operations, number range and speed for each player. Used as a handicap, that turns a lopsided game into a close one.</p>
+<div class="table-wrap"><table>
+  <tr><th>Different operations</th><td>The youngest plays addition only, older kids add multiplication, and adults turn on all four. Same game, different sums.</td></tr>
+  <tr><th>Different ranges</th><td>Each player picks Easy (adding and subtracting up to 10), Normal (up to 20) or Hard (up to 50), and you compare scores.</td></tr>
+  <tr><th>Different speeds</th><td>In Falling Problems and Balloon Pop, the speed goes from Very slow to Very fast in five steps.</td></tr>
+  <tr><th>Beat your own score</th><td>Rank people by how much they improved on their last score instead of by raw points. It stays fair however big the skill gap.</td></tr>
+</table></div>
+<p>Don't worry if your first handicaps aren't quite right. When someone wins two rounds in a row, move just that person up a step, and keep adjusting as you go. For a sense of what suits each age, see <a href="/en/guide/practice-by-grade/">Practice settings by grade</a>.</p>
+
+<h2>A family tournament for the holidays</h2>
+<p>When everyone is under one roof, try running a small tournament. Done like this, it takes about half an hour.</p>
+<ol>
+  <li><b>Heats</b>: everyone plays one round of True or False. Start with a game anyone can play, so nobody sits it out.</li>
+  <li><b>Teams</b>: pair the top scorer with the bottom scorer, second with second-to-last, and so on. Generations mix without anyone having to arrange it.</li>
+  <li><b>Main round</b>: teammates take turns at 1 min Challenge and add their scores together.</li>
+  <li><b>Final</b>: the top two teams settle it with Beat the Clock.</li>
+</ol>
+<p>The prize doesn't need to be anything grand. A night off washing up, or the right to pick tomorrow's dinner, is plenty to get people fired up.</p>
+
+<h2>Family far away? Use a group challenge</h2>
+<p>Once the holidays are over, many families scatter again. That's where <b>group challenges</b> in the SumSum Playground app come in. Create an "Our family" room in the app and post the link in the family group chat; tapping it opens that room right in the app, and anyone who doesn't have the app yet is taken to the install page.</p>
+<p>Everyone gets the same problems for a day, and the ranking restarts every three days. Each person plays when it suits them and checks the standings in the chat, and relatives who don't often message each other suddenly have something to talk about. Since everyone in a group challenge plays under the same conditions, cheer the younger ones on for beating their own last score rather than for where they rank. Setting up a room is explained in the <a href="/en/guide/group-match/">group challenge guide</a>.</p>
+
+<h2>A few ground rules that keep it fun</h2>
+<ul>
+  <li><b>Keep rounds short</b>: one game after dinner, often, lasts longer than a marathon session now and then.</li>
+  <li><b>No teasing</b>: laugh at someone's wrong answer and they won't put their hand up next time. Point out what they did well first.</li>
+  <li><b>Grown-ups play for real</b>: once there's a handicap, adults should genuinely try to win. That's what makes a child's victory feel earned.</li>
+</ul>
+<p>For more ways to compete with friends and colleagues, see <a href="/en/guide/math-game-with-friends/">Math games to play with friends</a>.</p>
+
+<div class="tip"><p><b>What the app adds</b> — in the SumSum Playground app you can create your own family room and compete on its leaderboard. Saving a record in a room unlocks the "Let's play" badge, and finishing first unlocks "Room champion".</p></div>
+'''},
 ]
