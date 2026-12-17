@@ -9,7 +9,7 @@
 - [x] two-digit-multiplication | learn | 두 자리 곱셈 암산 요령 (11 곱하기, 25 곱하기 등) (2026-12-03)
 - [x] math-quiz-game | find | 수학 퀴즈 게임 — 혼자·여럿이 하는 방법 (2026-12-10)
 - [x] family-game | find | 온 가족이 하는 게임 — 세대가 달라도 같이 겨루는 법 (2026-12-14)
-- [ ] icebreaker-game | find | 회사·모임 아이스브레이킹 게임으로 계산 대결
+- [x] icebreaker-game | find | 회사·모임 아이스브레이킹 게임으로 계산 대결 (2026-12-17)
 - [ ] classroom-math-game | find | 반 전체가 하는 수학 게임 (선생님용)
 - [ ] commute-brain-workout | learn | 출퇴근 5분 두뇌 운동 루틴
 - [ ] vacation-math | learn | 방학 동안 연산 감각 유지하는 법

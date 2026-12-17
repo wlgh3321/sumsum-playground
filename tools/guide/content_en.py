@@ -1540,3 +1540,51 @@ Drop it and you get 13 (wrong); the answer is 103</div>
 <div class="tip"><p><b>What the app adds</b> — in the SumSum Playground app you can create your own family room and compete on its leaderboard. Saving a record in a room unlocks the "Let's play" badge, and finishing first unlocks "Room champion".</p></div>
 '''},
 ]
+
+PAGES += [
+{
+'slug': 'icebreaker-game', 'cat': 'find', 'mins': 5,
+'title': 'Icebreaker games for work and groups — a 5-minute mental math showdown',
+'desc': 'Break the ice at meetings, workshops and get-togethers with a quick mental math showdown: which game to pick, how to run it in different settings, and how to keep the mood friendly.',
+'body': '''
+<p class="lead">The first five minutes with a room full of new faces are always a little awkward, and a round of introductions rarely fixes it. Try slipping in a quick mental math showdown instead. There's almost nothing to explain, anyone can play regardless of age or job title, and results come in fast enough to get people laughing. Here's how to run one at a team meeting, a workshop or a club night.</p>
+
+<h2>Why a number game makes a good icebreaker</h2>
+<p>Icebreakers usually flop for one of three reasons: they take too long to set up, only a few people get into them, or someone ends up put on the spot. A math showdown avoids all three fairly easily.</p>
+<ul>
+  <li><b>One-sentence rules</b>: "If the equation is right, tap O; if it's wrong, tap X." You can start the moment you've said it.</li>
+  <li><b>Short rounds</b>: a round is over in a minute, so even taking turns doesn't drag.</li>
+  <li><b>Nothing personal</b>: games that ask about hobbies or family make some people uneasy. In front of a sum, everyone starts from the same line.</li>
+</ul>
+
+<h2>Three things to settle before you start</h2>
+<ol>
+  <li><b>Pick one game</b>: with a group that's just met, <a href="/en/guide/true-or-false/">True or False</a> is the safest bet. It's just O or X, so people who rarely play phone games can keep up. For a bit more competitive edge, try <a href="/en/guide/time-challenge/">1 min Challenge</a>, where you pick the answer from 12 options.</li>
+  <li><b>Level the playing field</b>: if everyone plays on their own phone, use <b>Ranked</b>. Everyone gets the same settings (Normal, all four operations), so nobody has to fiddle with options.</li>
+  <li><b>Decide how to check scores</b>: people can hold up their results screen, or the host can write names and scores on a whiteboard.</li>
+</ol>
+
+<h2>How to run it, by setting</h2>
+<h3>Five minutes before a meeting</h3>
+<p>Everyone gets out their phone and plays one round of Ranked True or False at the same time. Go round the table for scores, and give the winner the first word in the meeting, or a pass on speaking at all. It's done in five minutes, and the meeting starts on a lighter note.</p>
+<h3>Team rounds at a workshop</h3>
+<p>Split into teams and add up each member's score for a team total. However good one person is, the total belongs to the whole team, so people who aren't confident with numbers still have a part to play. Switch games each round and you've got a half-hour activity.</p>
+<h3>End-of-year parties and club nights</h3>
+<p>Hook one device up to a big screen and have people come up one at a time for a 1 min Challenge. Everyone else ends up cheering or shouting out answers, which is often when the biggest laughs happen. Finish with the top two going head to head in Beat the Clock for a tidy ending.</p>
+
+<h2>Keeping the mood friendly</h2>
+<ul>
+  <li><b>Don't name the last place</b>: celebrate the winner loudly, but leave low scores unnamed. An icebreaker is about laughs, not rankings.</li>
+  <li><b>Keep prizes small</b>: a coffee, or first pick of seats at the next meeting, is plenty.</li>
+  <li><b>Two rounds, tops</b>: keep going because it's fun and only the strongest players stay excited. Stop while people still want more.</li>
+  <li><b>Use nicknames</b>: if anyone posts a score to the Hall of Fame, a nickname is better than a real name.</li>
+</ul>
+<p>If skill levels in the group vary a lot, try a handicap by giving each person a different level in Practice. The <a href="/en/guide/family-game/">family games guide</a> shows how.</p>
+
+<h2>Keeping it going afterwards</h2>
+<p>If it feels a shame to stop there, carry on with <b>group challenges</b> in the SumSum Playground app. Create a room in the app, something like "Team 3 Number Crunchers", and post the link in your group chat or work messenger. Tapping it opens the room right in the app, and anyone who doesn't have the app yet is taken to the install page.</p>
+<p>Everyone gets the same problems for a day, and the ranking restarts every three days. Play a round over lunch, check the standings, and even people who only just met have an easy opener: "What did you get yesterday?" Setting up a room is covered in the <a href="/en/guide/group-match/">group challenge guide</a>, and more ways to compete are in <a href="/en/guide/math-game-with-friends/">Math games to play with friends</a>.</p>
+
+<div class="tip"><p><b>What the app adds</b> — in the SumSum Playground app you can create your own group room, and the Hall of Fame shows your rank even if you're outside the top 20. Saving a record in a room unlocks the "Let's play" badge, and finishing first unlocks "Room champion".</p></div>
+'''},
+]
