@@ -1588,3 +1588,56 @@ PAGES += [
 <div class="tip"><p><b>What the app adds</b> — in the SumSum Playground app you can create your own group room, and the Hall of Fame shows your rank even if you're outside the top 20. Saving a record in a room unlocks the "Let's play" badge, and finishing first unlocks "Room champion".</p></div>
 '''},
 ]
+
+PAGES += [
+{
+'slug': 'classroom-math-game', 'cat': 'find', 'mins': 5,
+'title': 'Classroom math games for the whole class — 4 five-minute activities with no prep',
+'desc': 'Four no-prep math games the whole class can play from one screen, plus tips for mixed abilities and a quick checklist for teachers.',
+'body': '''
+<p class="lead">The bell has gone, but half the class is still at recess in their heads. Or the lesson wraps up early and you have five minutes to fill. These math games are made for moments like that. There's nothing to print and no student accounts to set up. One screen is enough for the whole class.</p>
+
+<h2>Which game fits your classroom?</h2>
+<p>The best whole-class games <b>keep waiting to a minimum</b>. If one student plays while everyone else watches, the noise level tells you soon enough. Start with the devices you have and the time you've got.</p>
+<div class="table-wrap"><table>
+  <tr><th>One screen, 5 minutes</th><td>A class vote with True or False</td></tr>
+  <tr><th>One screen, 10 minutes or more</th><td>A whole-class relay with 60-Question Race</td></tr>
+  <tr><th>Younger students, short on time</th><td>Call out answers together with Balloon Pop</td></tr>
+  <tr><th>One tablet per group</th><td>Group totals with 1 min Challenge</td></tr>
+</table></div>
+
+<h2>Four ways to play</h2>
+<h3>1. Class vote: True or False</h3>
+<p>Put the game on the board or TV. For each equation, everyone makes an O or an X with their arms, and you tap whichever side has more votes. A wrong call costs 10 points and 3 seconds, so students soon start checking each other's thinking. Afterwards, go back to just one question and ask, "How did you know it was wrong?" If someone spotted it from the last digit without doing the whole sum, you have a ready-made teaching moment. The <a href="/en/guide/true-or-false/">True or False guide</a> covers these checking tricks.</p>
+<h3>2. Whole-class relay: 60-Question Race</h3>
+<p>Go around the room with each student answering one question while one person types. A class of 30 gets through all 60 in two laps, a class of 20 in three. The score is the time it takes to get all 60 right, so the opponent isn't the class next door or the kid at the next desk. It's <b>your own class last time</b>. Agree beforehand that anyone who gets stuck receives a hint, not the answer.</p>
+<h3>3. Call it out: Balloon Pop</h3>
+<p>When a problem appears, the class calls out the answer and one student at the front pops the right balloon out of four. In Practice, choose addition only, set the range to Easy and the speed to Very slow, and younger students can keep up comfortably. Keep the same student at the front for a whole round, rather than swapping after each question, to cut down on traffic.</p>
+<h3>4. Group battle: 1 min Challenge</h3>
+<p>Each group member plays one round, and the group adds up its scores. Players pick the answer from 12 options and lose 5 points for a wrong tap, so rushing doesn't pay. If your groups aren't the same size, compare averages instead of totals.</p>
+
+<h2>Keeping every student involved</h2>
+<p>This is the hard part. Once a few quick students start blurting out answers, everyone else stops thinking.</p>
+<ul>
+  <li><b>Answer on a signal</b>: count to three and have everyone respond together, so slower thinkers get time to work it out.</li>
+  <li><b>Start easy</b>: play the first round at a level everyone can manage, then go up a step for the second.</li>
+  <li><b>Share out the jobs</b>: rotate who answers, who types and who keeps score, so students who aren't confident with numbers still have a role.</li>
+  <li><b>Praise progress</b>: mention how much the class or group improved before you mention who came first.</li>
+</ul>
+<p>To match operations and number ranges to your grade, use the <a href="/en/guide/practice-by-grade/">level-by-level settings table</a>.</p>
+
+<h2>A quick checklist before class</h2>
+<ul>
+  <li><b>Do a test run</b>: check the text size and volume on the classroom screen. Sound effects and music can be turned off separately.</li>
+  <li><b>Say when it ends</b>: "Two rounds, then books open" makes it much easier to move on.</li>
+  <li><b>Use nicknames</b>: remind students not to enter their real name or school name in the Hall of Fame.</li>
+  <li><b>Watch for ads</b>: the website may show ads, so stay close when young students are doing the tapping.</li>
+</ul>
+<p>There's more on safe use in <a href="/en/guide/for-parents-and-teachers/">A guide for parents and teachers</a>.</p>
+
+<h2>Keeping it going outside class</h2>
+<p>For a club or after-school group, try a <b>group challenge</b> in the SumSum Playground app. Create a room in the app and share the link; tapping it opens that room right in the app, and anyone who doesn't have the app yet is taken to the install page. Everyone gets the same problems for a day and the ranking restarts every three days, which makes a natural three-day round. Keep it optional rather than setting it as homework, so students without a phone don't feel left out. Setting up a room is covered in the <a href="/en/guide/group-match/">group challenge guide</a>.</p>
+
+<div class="tip"><p><b>Teachers can play too</b> — SumSum Playground is a number game for adults as much as for kids. In the app, the Hall of Fame shows your rank even if you're outside the top 20, and badges unlock as your records build up. Let your own score slip, and your students will have one more target to beat.</p></div>
+'''},
+]
