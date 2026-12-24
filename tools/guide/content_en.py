@@ -1641,3 +1641,57 @@ PAGES += [
 <div class="tip"><p><b>Teachers can play too</b> — SumSum Playground is a number game for adults as much as for kids. In the app, the Hall of Fame shows your rank even if you're outside the top 20, and badges unlock as your records build up. Let your own score slip, and your students will have one more target to beat.</p></div>
 '''},
 ]
+
+PAGES += [
+{
+'slug': 'commute-brain-workout', 'cat': 'learn', 'mins': 5,
+'title': 'A 5-minute brain workout for your commute — a number game routine for the train or bus',
+'desc': 'A five-minute brain workout you can do on the train or bus with just your phone: which games suit standing or sitting, a morning and an evening routine, and how not to miss your stop.',
+'body': '''
+<p class="lead">On most commutes, the phone screen fills up with short videos and headlines. What if you set aside five minutes of that for a number game? Each round takes about a minute, so a couple of stops is plenty, and because every round has a clear finish, you never get off mid-game. Here's a routine you can start on your next train or bus ride.</p>
+
+<h2>Why the commute?</h2>
+<p>Habits stick best when they're tied to something you already do every day. A commute happens at roughly the same time, along the same route, day after day, which makes it a natural slot for a short practice session. Pick a starting cue, like "one round once I'm through the ticket gate" or "one round when I've found a seat on the bus", and soon you won't need to remind yourself. There's more on building the habit in <a href="/en/guide/five-minute-habit/">Building a five-minute daily math habit</a>.</p>
+
+<h2>Standing or sitting? Pick your game to match</h2>
+<p>When you're holding a strap on a packed train, you only have one hand for your phone, so games with fewer things to tap work best. Once you get a seat, you can switch to the games where you type answers with both thumbs.</p>
+<div class="table-wrap"><table>
+  <tr><th>Standing, one hand</th><td>True or False (just O and X), Beat the Clock (4 options), Balloon Pop (tap the right balloon)</td></tr>
+  <tr><th>Sitting, both hands</th><td>1 min Challenge (12 options), Falling Problems, 60-Question Race (number keypad)</td></tr>
+</table></div>
+<p>With 12 options on screen, 1 min Challenge can be a stretch for one thumb, and a jolt that lands you on the wrong answer costs 5 points. While you're standing, games with big buttons are the less frustrating choice.</p>
+
+<h2>A 5-minute routine for the morning</h2>
+<p>In the morning, the goal is to wake your brain up. Start with simple decisions and build up speed.</p>
+<ol>
+  <li><b>True or False, 1 minute</b>: just decide whether each equation is right. You can often tell from the last digit, or whether the answer should be odd or even, without working out the whole thing, so it makes a gentle warm-up.</li>
+  <li><b>1 min Challenge, 1 minute</b>: if you're sitting, find each answer among 12 options. If you're standing, swap in <b>Beat the Clock</b>. The clock starts at 30 seconds, and every right answer adds time.</li>
+  <li><b>One round of 60-Question Race</b>: only if you're sitting. It usually takes two to four minutes, so check how many stops you have left before you start.</li>
+</ol>
+<p>Short on time? Steps 1 and 2 are enough. Doing it every day matters more than doing it for long.</p>
+
+<h2>A 5-minute routine for the ride home</h2>
+<p>By the evening your head is already tired. Rather than chasing a record, aim to wind down.</p>
+<ul>
+  <li>One round of <b>Balloon Pop</b> at a slow speed in Practice. Work out the answer first, then look for the balloon.</li>
+  <li>One round of <b>Falling Problems</b> on Slow in Practice. Clearing the lowest cards first is a nice way to pull a scattered day back into focus.</li>
+  <li>If you have a moment left, glance at the <b>mistakes list</b> on the results screen. It shows you which sums keep tripping you up.</li>
+</ul>
+<p>If it's been years since you did mental math, have a look at <a href="/en/guide/mental-math-for-adults/">Mental math for adults</a> first. The tricks there make the games much easier going.</p>
+
+<h2>A few ground rules for the train</h2>
+<ul>
+  <li><b>Mute it</b>: the sound and music buttons at the top of the screen turn effects and background music off separately.</li>
+  <li><b>Stop when you walk</b>: put the game away on stairs, in transfer corridors and at crossings. You can start a fresh round in a minute.</li>
+  <li><b>Never while driving</b>: if you drive to work, move this routine to after you've parked, or to your lunch break.</li>
+  <li><b>Check your stop first</b>: get into the habit of counting the stops left before each round, and you'll be far less likely to ride past yours.</li>
+</ul>
+
+<h2>Watch your scores move</h2>
+<p>Stick with the same routine for a week and you'll start to see your scores shift. Compare Monday's 1 min Challenge score with Friday's. Some days go up and some go down, but seeing the trend is reason enough to come back tomorrow. For what each game exercises, see <a href="/en/guide/brain-game/">Brain game — a one-minute workout with numbers</a>.</p>
+
+<div class="tip"><p><b>In the app</b> — the SumSum Playground app starts with one tap on your home screen icon. It also counts how many days in a row you've played, and on the day you hit a 7-day streak you get an extra half heart. Set up a <a href="/en/guide/group-match/">group challenge</a> room with colleagues on the same commute, and you'll have something to talk about at lunch: who was fastest this morning.</p></div>
+
+<div class="tip"><p><b>Please note</b> — SumSum Playground is a game made for fun. It gives you a few minutes of focus, but it isn't a program for preventing or treating any illness.</p></div>
+'''},
+]

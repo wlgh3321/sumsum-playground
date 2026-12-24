@@ -11,7 +11,7 @@
 - [x] family-game | find | 온 가족이 하는 게임 — 세대가 달라도 같이 겨루는 법 (2026-12-14)
 - [x] icebreaker-game | find | 회사·모임 아이스브레이킹 게임으로 계산 대결 (2026-12-17)
 - [x] classroom-math-game | find | 반 전체가 하는 수학 게임 (선생님용) (2026-12-21)
-- [ ] commute-brain-workout | learn | 출퇴근 5분 두뇌 운동 루틴
+- [x] commute-brain-workout | learn | 출퇴근 5분 두뇌 운동 루틴 (2026-12-24)
 - [ ] vacation-math | learn | 방학 동안 연산 감각 유지하는 법
 - [ ] free-math-game-app | find | 무료 수학 게임 앱 고르는 기준
 - [ ] parents-math-game | find | 부모님과 함께하는 계산 게임 (건강 효과 단정 금지)
