@@ -1695,3 +1695,64 @@ PAGES += [
 <div class="tip"><p><b>Please note</b> — SumSum Playground is a game made for fun. It gives you a few minutes of focus, but it isn't a program for preventing or treating any illness.</p></div>
 '''},
 ]
+
+PAGES += [
+{
+'slug': 'vacation-math', 'cat': 'learn', 'mins': 5,
+'title': 'How to keep math skills sharp over the school holidays — a 5-minute-a-day plan',
+'desc': 'Arithmetic often feels slower after a long break. Measure where you start, follow a five-minute weekly plan, and get back up to speed before school.',
+'body': '''
+<p class="lead">Holidays are great, but the first math lesson back often comes with a surprise: "Why am I so slow at this now?" After a few weeks of hardly touching numbers, even things you know well take longer to come back. You don't need to race ahead to next term's material. Five minutes a day of keeping your arithmetic awake is enough to make the first day back feel a lot easier.</p>
+
+<h2>Aim to stay sharp, not to get ahead</h2>
+<p>When planning a break, it's tempting to set a big goal like "finish next term's workbook". The more ambitious the plan, though, the less likely it is to survive the first week. With arithmetic, regularly using what you already know matters more than learning something new, so a small goal tends to last.</p>
+<ul>
+  <li>Don't lose what you learned last term</li>
+  <li>Five minutes a day, five days a week</li>
+  <li>Call it a success if your score before school is as good as, or better than, your first-week score</li>
+</ul>
+<p>For why short, frequent practice works so well, see <a href="/en/guide/five-minute-habit/">Building a five-minute daily math habit</a>.</p>
+
+<h2>Week one: find your starting point</h2>
+<p>On day one, measure rather than practise. Play one round of <b>60-Question Race</b> at last term's level and write down your time and the mistakes list. That's the baseline you'll compare against for the rest of the break. To pick the right operations and number range, use the <a href="/en/guide/practice-by-grade/">level guide</a>.</p>
+<p>Look at which sums show up in the mistakes list. If the same kind keeps tripping you up, say the 7 and 8 times tables or subtraction with borrowing, that's your holiday homework. SumSum Playground remembers the problems you got wrong and brings them back more often in later games, so your weak spots come round again without you keeping a separate notebook.</p>
+
+<h2>A five-minute holiday plan</h2>
+<div class="table-wrap"><table>
+  <tr><th>Mon</th><td>Two rounds of 1 min Challenge, then a look at the mistakes list</td></tr>
+  <tr><th>Tue</th><td>One round of Falling Problems (Practice, Slow)</td></tr>
+  <tr><th>Wed</th><td>One round of True or False and one of 1 min Challenge</td></tr>
+  <tr><th>Thu</th><td>Your weakest operation only, in Balloon Pop or Falling Problems</td></tr>
+  <tr><th>Fri</th><td>One round of 60-Question Race to check your time</td></tr>
+  <tr><th>Weekend</th><td>Take a break, or play a round with the family</td></tr>
+</table></div>
+<p>Feel free to shuffle the days. What matters is tying the session to something you do every day, like "after breakfast" or "when I get back from my club". Without the school run, holiday days lose their shape quickly, so a fixed starting cue helps you remember.</p>
+
+<h2>Trips, holidays and lie-ins</h2>
+<p>Breaks come with family trips and big holidays, and missing a day or two is fine. The real trap is trying to catch up with "I skipped yesterday, so I'll do double today" and burning out.</p>
+<ul>
+  <li><b>Let missed days go</b>: just do your usual five minutes the next day.</li>
+  <li><b>One minute on the road</b>: in the car, a single round of True or False, with just two buttons, is plenty.</li>
+  <li><b>Turn family gatherings into a contest</b>: take turns and compare scores, and grown-ups and kids can play the same game together. There are ideas in <a href="/en/guide/family-game/">Family games for all ages</a>.</li>
+</ul>
+
+<h2>The week before school: get your speed back</h2>
+<p>If you've kept your skills ticking over, use the last week to nudge your speed up. Accuracy still comes first.</p>
+<ol>
+  <li>Play 60-Question Race with the same settings as week one and compare it with your baseline.</li>
+  <li>If the results screen shows 90% accuracy or better, raise the speed or number range by one step.</li>
+  <li>If accuracy drops, step back down. Getting back the feel of error-free work matters more than setting a record the night before school.</li>
+</ol>
+<p>To tackle the mistakes you make most often, type by type, see <a href="/en/guide/speed-and-accuracy/">Speed or accuracy? Cutting down careless mistakes</a>.</p>
+
+<h2>How parents can help</h2>
+<ul>
+  <li><b>Keep the plan in sight</b>: stick it on the fridge and tick off each day.</li>
+  <li><b>Praise showing up, not the score</b>: "You did it again today" does more for tomorrow than any high score.</li>
+  <li><b>Play a round yourself now and then</b>: SumSum Playground is a game adults enjoy too, and your score gives your child something to beat.</li>
+  <li><b>Stop while it's still fun</b>: thirty minutes because it was enjoyable can make tomorrow's five feel like a chore.</li>
+</ul>
+
+<div class="tip"><p><b>In the app</b> — the Records page in the SumSum Playground app counts how many days in a row you've played, and there are streak badges for 3 days, 7 days, 2 weeks and a whole month, so it works a lot like a holiday calendar. Set up a <a href="/en/guide/group-match/">group challenge</a> room with cousins or friends who live far away and send them the link: tapping it opens the room in their app, and anyone without the app is taken to the install page. Rankings reset every three days, so you can start a fresh contest several times over the break.</p></div>
+'''},
+]
