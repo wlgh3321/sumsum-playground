@@ -1756,3 +1756,53 @@ PAGES += [
 <div class="tip"><p><b>In the app</b> — the Records page in the SumSum Playground app counts how many days in a row you've played, and there are streak badges for 3 days, 7 days, 2 weeks and a whole month, so it works a lot like a holiday calendar. Set up a <a href="/en/guide/group-match/">group challenge</a> room with cousins or friends who live far away and send them the link: tapping it opens the room in their app, and anyone without the app is taken to the install page. Rankings reset every three days, so you can start a fresh contest several times over the break.</p></div>
 '''},
 ]
+
+PAGES += [
+{
+'slug': 'free-math-game-app', 'cat': 'find', 'mins': 5,
+'title': 'How to choose a free math game app — 6 things to check before you install',
+'desc': "Free math game apps are everywhere, but \"free\" means different things. Check ads and payments, privacy, difficulty settings and whether missed problems come back before you install.",
+'body': '''
+<p class="lead">Search an app store for "math game" and the free options never seem to end. Parents looking for something for their kids and adults after a quick brain warm-up on the commute end up asking the same question: which one is actually worth keeping? Before you install and delete a handful of them, run through these six checks.</p>
+
+<h2>1. Find out what kind of "free" it is</h2>
+<p>Not all free apps are free in the same way. Most fall into one of three groups.</p>
+<ul>
+  <li><b>Free with ads</b>: every game is open and ads pay the bills. What matters is when the ads appear and how often.</li>
+  <li><b>Partly free</b>: the first few levels are open and the rest are behind a paywall. It looks generous at first, until the level you actually need turns out to be locked.</li>
+  <li><b>Free trial, then subscription</b>: a few free days, then billing starts automatically. Know how to cancel before you start.</li>
+</ul>
+<p>The "In-App Purchases" line on the store page and the most recent reviews usually tell you which kind you're dealing with. If a child will use the device, set it to ask for a password before any purchase.</p>
+
+<h2>2. Check how much personal information it wants</h2>
+<p>You don't need a name, birthday or school to practise sums. If an app asks you to create an account the moment it opens, or wants contact details, it's worth asking why. If it has a leaderboard, look at how nicknames work and whether offensive ones are filtered. When kids play, encourage them to use <b>a nickname, not their real name</b>. There's more on this in <a href="/en/guide/for-parents-and-teachers/">A guide for parents and teachers</a>.</p>
+
+<h2>3. Make sure you can set the level yourself</h2>
+<p>A primary schooler and an adult in the same house want very different problems. A good arithmetic game gives you several dials to turn.</p>
+<ul>
+  <li>Can you switch on <b>only the operations you want</b> out of addition, subtraction, multiplication and division?</li>
+  <li>Can you pick a number range, as easy, normal or hard, or set it yourself?</li>
+  <li>Can you change how <b>fast</b> problems come?</li>
+</ul>
+<p>With all three, the same app works for a child just starting times tables and an adult brushing up for an aptitude test. For suggested settings by age, see <a href="/en/guide/practice-by-grade/">What to practise at each level</a>.</p>
+
+<h2>4. Look for more than one way to play</h2>
+<p>If every game is multiple choice, you get good at rough guessing. If every game makes you type the answer, it can start to feel like a worksheet. A mix of picking, typing and judging whether an equation is right lets you practise the same sums from different angles. Also check whether the app remembers the problems you missed and brings them back, so your weak spots get repeated without you keeping a list.</p>
+
+<h2>5. Short rounds, with records you can compare</h2>
+<p>Arithmetic sticks best with a few minutes, often. Games where a round is over in a minute or two fit that habit well. If an app piles on endless rewards and "just one more" notifications, it may be designed to keep you on screen rather than to help you practise. Look instead for things that <b>show whether you're improving</b>, like a best score to compare with last week and a list of the problems you got wrong.</p>
+
+<h2>How SumSum Playground measures up</h2>
+<p>Since the person who made it is writing this, here are the strengths and the gaps side by side.</p>
+<div class="table-wrap"><table>
+  <tr><th>Free</th><td>All six games are free. The website may show ads, and in the app you watch a short ad to get bonuses such as continuing a game. "Remove ads" is a one-time purchase, and there is no subscription.</td></tr>
+  <tr><th>Privacy</th><td>No sign-up or log-in. To enter the Hall of Fame you type a nickname of up to 8 characters.</td></tr>
+  <tr><th>Level</th><td>In Practice you choose the operations, the number range and one of five speeds.</td></tr>
+  <tr><th>Ways to play</th><td>Falling Problems, 1 min Challenge, 60-Question Race, Balloon Pop, Beat the Clock and True or False. Problems you miss come back more often.</td></tr>
+  <tr><th>Gaps</th><td>It covers the four operations only, with no fractions, geometry or word problems. Records are saved separately on each device.</td></tr>
+</table></div>
+<p>For which game suits which kind of practice, see <a href="/en/guide/arithmetic-games/">6 free arithmetic games</a>.</p>
+
+<div class="tip"><p><b>In the app</b> — the SumSum Playground app came out in November and is free on iPhone, iPad and Android. In the app you can see your own rank in the Hall of Fame even outside the top 20, and collecting the 24 badges earns you bonus hearts. You can also create a <a href="/en/guide/group-match/">group challenge</a> room just for family or friends: tapping the invite link opens the room in their app, and anyone without the app is taken to the install page. For everything else the app adds, see <a href="/en/guide/app-vs-web/">what the app adds</a>.</p></div>
+'''},
+]

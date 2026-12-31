@@ -13,7 +13,7 @@
 - [x] classroom-math-game | find | 반 전체가 하는 수학 게임 (선생님용) (2026-12-21)
 - [x] commute-brain-workout | learn | 출퇴근 5분 두뇌 운동 루틴 (2026-12-24)
 - [x] vacation-math | learn | 방학 동안 연산 감각 유지하는 법 (2026-12-28)
-- [ ] free-math-game-app | find | 무료 수학 게임 앱 고르는 기준
+- [x] free-math-game-app | find | 무료 수학 게임 앱 고르는 기준 (2026-12-31)
 - [ ] parents-math-game | find | 부모님과 함께하는 계산 게임 (건강 효과 단정 금지)
 - [ ] pixel-art-story | story | 레트로 픽셀 오락실 느낌을 만든 이야기
 - [ ] naming-the-app | story | '셈셈'이라는 이름을 지은 이야기
